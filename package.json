@@ -1,0 +1,25 @@
+{
+  "name": "tugas-2.-week-2-landing-page-with-tailwind-css-and-figma",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yeplannasri/Landing-Page-with-Tailwind-CSS-and-Figma.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yeplannasri/Landing-Page-with-Tailwind-CSS-and-Figma/issues"
+  },
+  "homepage": "https://github.com/yeplannasri/Landing-Page-with-Tailwind-CSS-and-Figma#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
