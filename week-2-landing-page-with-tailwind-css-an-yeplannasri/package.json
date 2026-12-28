@@ -1,0 +1,12 @@
+{
+  "name": "wph-assignment-2",
+  "version": "1.0.0",
+  "description": "Assignment 2 — Landing Page with Tailwind CSS",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  }
+}

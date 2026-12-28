@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Build output (di-generate oleh Tailwind CLI)
+src/output.css
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor (simpan konfigurasi bersama, abaikan sisanya)
+.idea/
+*.swp
+
+# AI coding agents (konfigurasi, instruksi, dan riwayat lokal)
+# Claude Code
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Agent umum / Codex / OpenCode
+AGENTS.md
+AGENTS.override.md
+.agents/
+.codex/
+.opencode/
+
+# Cursor
+.cursor/
+.cursorrules
+.cursorignore
+.cursorindexingignore
+
+# GitHub Copilot
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/agents/
+
+# Gemini
+GEMINI.md
+.gemini/
+
+# Windsurf
+.windsurf/
+.windsurfrules
+
+# Cline / Roo
+.cline/
+.clinerules
+.roo/
+.roorules
+
+# Aider, Continue, Kiro
+.aider*
+.continue/
+.kiro/
